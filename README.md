@@ -1,13 +1,43 @@
-Name: Zhe(Darren) Wang
-Course: CS 105.02- Spring 2026 Digital Media
-Assignment: Lab 7 (Data Visualization)
+# Global Sugar Price Visualization
 
-Description of Expected Result:
-This program visualizes global sugar prices over time using a line graph. The data is loaded from a CSV file, and each data point represents the price at a specific date. The graph includes labeled axes and a title. When the user hovers over a data point, the program highlights that point and displays its corresponding date and price.
+An interactive time-series visualization of global sugar prices built with Processing. This project uses CSV data to display long-term price trends and allows users to view exact date-price information through hover interaction.
 
-Paragraph (Inspiration, Design, Implementation, Experience):
-My inspiration for this project comes from my interest in economic data and how prices of important commodities change over time. Sugar is a widely traded agricultural product, and I wanted to explore how its price fluctuates and how those changes can be clearly visualized. To design and implement this visualization, I first loaded the dataset from a CSV file using Processing’s Table function. I stored the data into two arrays for prices and dates. Then I calculated the minimum and maximum values so I could scale the data correctly on the screen. I created the line graph by converting each data point into a proportional position, spreading time evenly along the x-axis and mapping price values onto the y-axis. I connected the points with lines to show the overall trend. For interactivity, I added a hover feature by checking whether the mouse is close to a data point. When the user hovers over a point, it is highlighted and a small box shows the exact date and price. One thing I noticed during this process is how important coordinate scaling is when turning data into a visual form. I also added some color changes to make higher and lower price values easier to see. Working on this assignment helped me better understand how raw data can be turned into meaningful visualizations. One challenge was implementing the hover interaction without using built-in distance functions, which required careful condition checks. Overall, this project improved my understanding of both programming and data visualization. The intrinsic value of working with this data is that it allowed me to connect programming with real-world economic information. Instead of just looking at numbers, I was able to see actual historical trends, which made the project more interesting and meaningful.
+## Demo
 
-References:
-Data source: Federal Reserve Economic Data (FRED)
-https://fred.stlouisfed.org/series/PSUGAISAUSDM
+![Demo Screenshot](demo.jpg)
+
+## Overview
+
+This project visualizes changes in global sugar prices over time using a line graph. The program loads sugar price data from a CSV file, stores date and price values, scales the data to fit the chart area, and renders a connected time-series graph.
+
+The visualization also includes hover tooltips. When users move the cursor near a data point, the program highlights that point and displays its corresponding date and sugar price.
+
+## Features
+
+- Loaded global sugar price data from a CSV file
+- Parsed date and price values using Processing's `Table` function
+- Stored data in arrays for easier access and visualization
+- Calculated minimum and maximum price values for dynamic scaling
+- Mapped time values to the x-axis and sugar prices to the y-axis
+- Rendered a connected line graph to show long-term price trends
+- Added hover interaction to highlight selected points and display exact values
+- Used color changes to make higher and lower price values easier to interpret
+
+## Tools Used
+
+- Processing
+- CSV data
+- Data visualization
+- Interactive graphics
+
+## Data Source
+
+The project uses global sugar price data from the Federal Reserve Economic Data database.
+
+Data series: [FRED PSUGAISAUSDM](https://fred.stlouisfed.org/series/PSUGAISAUSDM)
+
+## What I Learned
+
+Through this project, I practiced transforming raw economic data into a visual and interactive format. I learned how to load and parse CSV data, scale numerical values to screen coordinates, draw a time-series graph, and improve readability through hover-based interaction.
+
+This project also helped me better understand the importance of coordinate scaling in data visualization. Instead of only looking at raw numbers, I was able to use programming to reveal historical price trends in a clearer and more meaningful way.
